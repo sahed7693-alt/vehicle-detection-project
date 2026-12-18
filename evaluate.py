@@ -80,7 +80,7 @@ def operating_point(evaluation, raw_count, confidence):
 
         prediction_matched = record["dtMatches"][0] != 0
         prediction_ignored = record["dtIgnore"][0]
-        ground_truth_missed = (record["gtMatches"][0] == 0) & ~record["gtIgnore"]
+        ground_truth_missed = (record["gtMatches"][0] == 0) & ~np.asarray(record["gtIgnore"], dtype=bool)
 
         false_positives = ~prediction_matched & ~prediction_ignored
         tp += int(np.count_nonzero(prediction_matched & ~prediction_ignored))
