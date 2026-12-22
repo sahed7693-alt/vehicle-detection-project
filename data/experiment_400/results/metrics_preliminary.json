@@ -1,0 +1,33 @@
+{
+  "evaluator": "pycocotools COCOeval (independent evaluation)",
+  "image_count": 400,
+  "annotated_vehicles": 1236,
+  "eligible_vehicles": 1226,
+  "match_iou": 0.5,
+  "threshold_max_detections_per_image": 300,
+  "thresholds": [
+    {
+      "confidence": 0.25,
+      "raw_predictions": 1063,
+      "ignored_predictions": 32,
+      "tp": 795,
+      "fp": 236,
+      "fn": 431,
+      "precision": 0.7710960232783706,
+      "recall": 0.6484502446982056
+    },
+    {
+      "confidence": 0.5,
+      "raw_predictions": 591,
+      "ignored_predictions": 6,
+      "tp": 543,
+      "fp": 42,
+      "fn": 683,
+      "precision": 0.9282051282051282,
+      "recall": 0.4429037520391517
+    }
+  ],
+  "vehicle_ap50": 0.7300650482952423,
+  "ap50_max_detections_per_image": 100,
+  "ap50_prediction_file": "predictions_ap50.json"
+}
