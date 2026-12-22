@@ -8,7 +8,7 @@ PROJECT = Path(__file__).resolve().parent
 SUBSET = PROJECT / "data" / "coco_subset"
 WEIGHTS = PROJECT / "weights" / "yolo11n.pt"
 YOLO_TO_COCO = {2: 3, 3: 4, 5: 6, 7: 8}
-IMAGE_SIZE = 640
+IMAGE_SIZE = 960
 NMS_IOU = 0.7
 
 
